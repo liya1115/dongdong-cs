@@ -1,10 +1,10 @@
 {
-  "version": "3.13",
+  "version": "3.14",
   "date": "2026-12-26",
-  "file": "DongDongAI-CS-Setup-v3.13.exe",
-  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v3.13/DongDongAI-CS-Setup-v3.13.exe",
-  "sha256": "323740ac0045b084233bd2069e4b4123ea2554646479e58ba0ac64a7cee190b4",
-  "size": 213500102,
-  "notes": "v3.13：观察指纹(会话变了作废回复)、阶段日志[STAGE]、发送未确认即暂停、回放截图 before/after",
+  "file": "DongDongAI-CS-Setup-v3.14.exe",
+  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v3.14/DongDongAI-CS-Setup-v3.14.exe",
+  "sha256": "f60ccf79b95b78339d6ab0bfa765d09b82f13f6db2de1c9990089cc6381b3c7c",
+  "size": 213520598,
+  "notes": "v3.14 修 v3.13 发送确认误报导致自动暂停关浏览器；等 6 秒+新增消息判定；未确认只 WARN；登录 sweep 重试；卡顿误判修复",
   "mirror_prefix": "https://gh-proxy.com/"
 }
