@@ -1,10 +1,10 @@
 {
-  "version": "3.9",
+  "version": "3.10",
   "date": "2026-12-26",
-  "file": "DongDongAI-CS-Setup-v3.9.exe",
-  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v3.9/DongDongAI-CS-Setup-v3.9.exe",
-  "sha256": "a7320f53e69a97f94b225499295cfc752e3f40ab5d6216a68d786105ed406f71",
-  "size": 213556655,
-  "notes": "修复 B01：模型接口读超时导致接待中断",
+  "file": "DongDongAI-CS-Setup-v3.10.exe",
+  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v3.10/DongDongAI-CS-Setup-v3.10.exe",
+  "sha256": "c2eed027dcd8ad383e0055425406c783c08f1246e095aea91e94858591622447",
+  "size": 213510466,
+  "notes": "B01 接口超时容错；B02 登录后补回遗留会话；B03 最小化不再误退出；B04 卡顿恢复重扫；B05 界面请求超时+防重入",
   "mirror_prefix": "https://gh-proxy.com/"
 }
