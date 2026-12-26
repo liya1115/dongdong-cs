@@ -1,0 +1,10 @@
+{
+  "version": "3.9",
+  "date": "2026-12-26",
+  "file": "DongDongAI-CS-Setup-v3.9.exe",
+  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v3.9/DongDongAI-CS-Setup-v3.9.exe",
+  "sha256": "a7320f53e69a97f94b225499295cfc752e3f40ab5d6216a68d786105ed406f71",
+  "size": 213556655,
+  "notes": "修复 B01：模型接口读超时导致接待中断",
+  "mirror_prefix": "https://gh-proxy.com/"
+}
