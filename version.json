@@ -1,10 +1,10 @@
 {
-  "version": "3.11",
+  "version": "3.12",
   "date": "2026-12-26",
-  "file": "DongDongAI-CS-Setup-v3.11.exe",
-  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v3.11/DongDongAI-CS-Setup-v3.11.exe",
-  "sha256": "a9a630385be72d0bdf525acee09750ba42ad983812a127af4c821e4d9b373574",
-  "size": 213498477,
-  "notes": "v3.11 降风控：本机正式 Chrome(channel=chrome,可回退) + 打字节奏随机化；其余同 v3.10",
+  "file": "DongDongAI-CS-Setup-v3.12.exe",
+  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v3.12/DongDongAI-CS-Setup-v3.12.exe",
+  "sha256": "4acbde7aac23c2170d87cc08bd847e13af7c6be83b9e044c4098f969957419ff",
+  "size": 213516494,
+  "notes": "v3.12：卡片加载失败不再被识别成表情包（改请客户重发/发商品名）；发送回显等待 600ms→1.8s",
   "mirror_prefix": "https://gh-proxy.com/"
 }
