@@ -1,10 +1,10 @@
 {
-  "version": "4.0.0",
+  "version": "4.0.1",
   "date": "2026-12-28",
-  "file": "DongDongAI-CS-v4.0.0.exe",
-  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.0/DongDongAI-CS-v4.0.0.exe",
-  "sha256": "1ed8d3ce19c4b2a92e771baf1cee969721e42719cc29a33892d897284ae00760",
-  "size": 3683840,
-  "notes": "v4.0.0 Rust 重写版首版（3.7MB 单文件 exe）：CDP 直连接待、知识库强命中直答、转人工提醒（深色窗+语音3遍+30秒自动恢复）、人工介入让位与3分钟交回AI、启动先挂起扫历史、心跳上报+诊断包、检查更新与自动更新",
+  "file": "DongDongAI-CS-v4.0.1.exe",
+  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.1/DongDongAI-CS-v4.0.1.exe",
+  "sha256": "a6ca6dbb5f63bebad493c29c22b09c1744bcaf5116906add2705234172ae690e",
+  "size": 3752448,
+  "notes": "v4.0.1：MCP 连接（WorkBuddy/豆包）+ 安装包内置浏览器 + 使用说明书",
   "mirror_prefix": "https://gh-proxy.com/"
 }
