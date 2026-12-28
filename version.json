@@ -1,10 +1,10 @@
 {
-  "version": "4.0.1",
+  "version": "4.0.2",
   "date": "2026-12-28",
-  "file": "DongDongAI-CS-v4.0.1.exe",
-  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.1/DongDongAI-CS-v4.0.1.exe",
-  "sha256": "a6ca6dbb5f63bebad493c29c22b09c1744bcaf5116906add2705234172ae690e",
-  "size": 3752448,
-  "notes": "v4.0.1：MCP 连接（WorkBuddy/豆包）+ 安装包内置浏览器 + 使用说明书",
+  "file": "DongDongAI-CS-v4.0.2.exe",
+  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.2/DongDongAI-CS-v4.0.2.exe",
+  "sha256": "0f13fdc58b61a6bbb9fff97161def2434cea26832b34d5600c9c95cfca748e16",
+  "size": 3753984,
+  "notes": "v4.0.2：首次使用引导（没填 Key 黄条提示）+ 示例知识库模板；含 4.0.1 的 MCP 连接与内置浏览器",
   "mirror_prefix": "https://gh-proxy.com/"
 }
