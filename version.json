@@ -1,10 +1,10 @@
 {
-  "version": "4.0.4",
+  "version": "4.0.5",
   "date": "2026-12-28",
-  "file": "DongDongAI-CS-v4.0.4.exe",
-  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.4/DongDongAI-CS-v4.0.4.exe",
-  "sha256": "0f61ee8dce92d78d20883abc1901131e9cb9df25f61949ab76c1ab62f75a894c",
-  "size": 4005888,
-  "notes": "v4.0.4：新增「售后」页（售后单：物流/退换/质量类转人工；待跟进：AI 答应核实后的主动回复，AI 起草+发送给客户）；物流类关键词转人工；修：重启后误判人工接入不回消息、未读标记不消导致会话反复跳、自动回复率超100%",
+  "file": "DongDongAI-CS-v4.0.5.exe",
+  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.5/DongDongAI-CS-v4.0.5.exe",
+  "sha256": "7ebda5f82293230c8d7f9a9a35ca3d1df67e7a08ea0e905713bf5c6d05441510",
+  "size": 4008448,
+  "notes": "v4.0.5：把「售后」合并进「待人工」一个窗口（待办结 / 已办结 两块，类型区分 转人工/情绪/物流/售后/待跟进；待跟进可 AI 起草 + 一键发送给客户）；修 售后与待人工重复显示；修 转人工提醒窗被主界面挡住看不到（拉到最前台+置顶）、点「知道了」先停声再关窗；修 运行日志重启后空白（启动预载 app.log 最后 200 行）；滚轮翻页加阀门：滑到底/顶先回弹停住，停顿后再滑一次才翻页，灵敏度调高（×2.5）；客户端内 logo 与 favicon 改成红底 JD",
   "mirror_prefix": "https://gh-proxy.com/"
 }
