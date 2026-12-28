@@ -1,10 +1,10 @@
 {
-  "version": "3.14",
-  "date": "2026-12-26",
-  "file": "DongDongAI-CS-Setup-v3.14.exe",
-  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v3.14/DongDongAI-CS-Setup-v3.14.exe",
-  "sha256": "f60ccf79b95b78339d6ab0bfa765d09b82f13f6db2de1c9990089cc6381b3c7c",
-  "size": 213520598,
-  "notes": "v3.14 修 v3.13 发送确认误报导致自动暂停关浏览器；等 6 秒+新增消息判定；未确认只 WARN；登录 sweep 重试；卡顿误判修复",
+  "version": "4.0.0",
+  "date": "2026-12-28",
+  "file": "DongDongAI-CS-v4.0.0.exe",
+  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.0/DongDongAI-CS-v4.0.0.exe",
+  "sha256": "65d9815a11951f0b8548f0b30ca948cf4c49854cd7a0b3923c3a6fe7fde36be9",
+  "size": 3681280,
+  "notes": "v4.0.0 Rust 重写版首版（3.7MB 单文件 exe）：CDP 直连接待、知识库强命中直答、转人工提醒（深色窗+语音3遍+30秒自动恢复）、人工介入让位与3分钟交回AI、启动先挂起扫历史、心跳上报+诊断包、检查更新与自动更新",
   "mirror_prefix": "https://gh-proxy.com/"
 }
