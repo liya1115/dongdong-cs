@@ -3,8 +3,8 @@
   "date": "2026-12-28",
   "file": "DongDongAI-CS-v4.0.3.exe",
   "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.3/DongDongAI-CS-v4.0.3.exe",
-  "sha256": "6ff0402cd664ffff78b45b3ec796c3edcf8f0bb863e3c1b4dc7d98727630ea20",
-  "size": 3944448,
+  "sha256": "21404b80f3ede5980e84b89b1b08d9e1d5b1cba8143a96f2f975ed7508fb1012",
+  "size": 3972608,
   "notes": "v4.0.3：开票先回话术再记录、违禁词自带133条、日志一键复制排障、未答问题AI起草+知识库体检、坐席AI建议、多店汇总+CSV导出、语音提醒自定义、统计补全未回消息、使用说明重排+帮助链接、滚轮平滑翻页",
   "mirror_prefix": "https://gh-proxy.com/"
 }
