@@ -1,10 +1,10 @@
 {
-  "version": "4.0.7",
+  "version": "4.0.8",
   "date": "2026-12-29",
-  "file": "DongDongAI-CS-v4.0.7.exe",
-  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.7/DongDongAI-CS-v4.0.7.exe",
-  "sha256": "d30f895ee3c6a5972d4c19fae89d68a3a44fab3e9e33e87ddb22725e363329f8",
-  "size": 4016128,
-  "notes": "v4.0.7：大模型服务商补齐 11 项（通义千问/豆包/智谱/Kimi/文心/MiniMax/OpenAI/Gemini/本地模型/自定义）；服务商下拉右边新增「去官网申请 Key ↗」按钮，按所选服务商跳对应官网申请页",
+  "file": "DongDongAI-CS-v4.0.8.exe",
+  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.8/DongDongAI-CS-v4.0.8.exe",
+  "sha256": "d7196ac91f8fbf6e5daa1493276b242f91b5ae7a78e9423d113b9dcef5137958",
+  "size": 4016640,
+  "notes": "v4.0.8：设置 → 接待规则新增「转人工灵敏度」——客户连续命中 N 条消息才转人工（默认 1＝命中即转，可调 1–10）；使用说明写明首次登录网址 dongdong.jd.com",
   "mirror_prefix": "https://gh-proxy.com/"
 }
