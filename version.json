@@ -1,10 +1,10 @@
 {
-  "version": "4.0.9",
-  "date": "2026-12-29",
-  "file": "DongDongAI-CS-v4.0.9.exe",
-  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.9/DongDongAI-CS-v4.0.9.exe",
-  "sha256": "fd2790bf3d06560c228b7bd5bf8d988399c43c01e1e71fe71284ddee1f8d3edd",
-  "size": 4021248,
-  "notes": "v4.0.9：店铺分 POP / 自营——新建店铺和设置可选类型；自营店铺启动时先打开京东商家后台 shop.jd.com 扫码拿登录态，登录成功自动跳咚咚工作台进自营客服账号",
+  "version": "4.0.10",
+  "date": "2026-12-31",
+  "file": "DongDongAI-CS-v4.0.10.exe",
+  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.10/DongDongAI-CS-v4.0.10.exe",
+  "sha256": "72dc94f8c089543f65230e87446e039b7bf3b532fdadac8ff2898ab38596006b",
+  "size": 4022784,
+  "notes": "v4.0.10：遥测报错和心跳带上电脑名与店铺名（店铺显示名字，不再只有 s2/s3；机器显示 机器码(电脑名)）",
   "mirror_prefix": "https://gh-proxy.com/"
 }
