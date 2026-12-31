@@ -1,10 +1,10 @@
 {
-  "version": "4.0.13",
+  "version": "4.0.14",
   "date": "2026-12-31",
-  "file": "DongDongAI-CS-v4.0.13.exe",
-  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.13/DongDongAI-CS-v4.0.13.exe",
-  "sha256": "fe2a7a66d96f7f2613e52eb34b6d4dfe2278f6cdc988c388089797c13a76a2a9",
-  "size": 4143104,
-  "notes": "v4.0.13：掉登录弹窗大标题改为「🔒 客服已掉线」，与语音「客服已掉线，请及时处理」对齐",
+  "file": "DongDongAI-CS-v4.0.14.exe",
+  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.14/DongDongAI-CS-v4.0.14.exe",
+  "sha256": "32eec03c480d5d15c05ae9127111f5e89fc9d535d676984b1450d58b2c9bc7d7",
+  "size": 4143616,
+  "notes": "v4.0.14：掉登录弹窗正文=语音文案「客服已掉线，请及时处理」；弹窗类型显式 login；语音点窗口可重播",
   "mirror_prefix": "https://gh-proxy.com/"
 }
