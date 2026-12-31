@@ -1,10 +1,10 @@
 {
-  "version": "4.0.11",
+  "version": "4.0.12",
   "date": "2026-12-31",
-  "file": "DongDongAI-CS-v4.0.11.exe",
-  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.11/DongDongAI-CS-v4.0.11.exe",
-  "sha256": "5dc7bc65465409b55e329f75db229d618508472bada1ce05cb35ae77b5728cef",
-  "size": 4241408,
-  "notes": "v4.0.11：掉登录（运行中跳到登录页）→ 弹窗「咚咚 · 掉登录提醒」+ 语音「店铺已被挤下线，客服账号已离线，请重新扫码登录」+ 遥测上报；10 分钟冷却",
+  "file": "DongDongAI-CS-v4.0.12.exe",
+  "url": "https://github.com/liya1115/dongdong-cs/releases/download/v4.0.12/DongDongAI-CS-v4.0.12.exe",
+  "sha256": "222f36d8912e0838502125f1ef85ecd7d53638ac36a0a775f1e283097461b2ba",
+  "size": 4143104,
+  "notes": "v4.0.12：掉登录语音改为「客服已掉线，请及时处理」；预览接口 text 含掉登录时也用该语音",
   "mirror_prefix": "https://gh-proxy.com/"
 }
